@@ -18,7 +18,7 @@ class ClementSamson:
         self.major     = "Data & IA"
         self.minor     = "Generative AI"
         self.languages = ["Français", "English (B1+)", "Español (B1)"]
-        self.mindset   = "Progresser un peu chaque jour"
+        self.mindset   = "Progresser chaque jour"
 
     def looking_for(self):
         return {
@@ -32,8 +32,8 @@ class ClementSamson:
 
 ```diff
 + [2025 → now ]  ESILV — cycle ingénieur, majeure Data & IA, mineure Generative AI
-+ [2023 → 2025]  Classe préparatoire PCSI / PC* — Lycée Albert Châtelet, Douai
-+ [2023       ]  Baccalauréat Maths / Physique-Chimie — mention Très bien
++ [2023 → 2025]  Classe préparatoire PCSI / PC* — Lycée Albert Châtelet
++ [2023       ]  Baccalauréat Maths / Physique-Chimie
 ```
 
 ## `> ls ./stack`
@@ -93,13 +93,6 @@ XGBoost        ▓▓▓▓▓▓▓▓▓░  R² 0.85 ✔</pre>
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/clementsmsn92/clementsmsn92/output/github-snake.svg"/>
   </picture>
 </p>
-
-## `> offline_mode`
-
-```yaml
-sport:   [tennis, football, cyclisme]
-musique: [production (FL Studio), piano, batterie, hautbois, solfège]
-```
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt=""/>
